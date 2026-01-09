@@ -1,0 +1,43 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:controls="clr-namespace:Sketchpad.App.Controls"
+        mc:Ignorable="d" d:DesignWidth="1200" d:DesignHeight="800"
+        x:Class="Sketchpad.App.MainWindow"
+        Title="Sketchpad">
+    <Grid ColumnDefinitions="*,280" RowDefinitions="*">
+        <controls:SketchpadViewport Name="Viewport" Grid.Column="0" />
+        <Border Grid.Column="1" Background="#1B1B1B" Padding="12">
+            <StackPanel Spacing="8">
+                <TextBlock Text="Controls (stub)" Foreground="White" FontWeight="Bold" />
+                <CheckBox Name="TwinkleToggle" Content="Twinkle" IsChecked="False" Foreground="White" />
+                <StackPanel Orientation="Horizontal" Spacing="6">
+                    <TextBlock Text="Interlace" Foreground="White" VerticalAlignment="Center" />
+                    <ComboBox Name="InterlaceStride" Width="80" SelectedIndex="0">
+                        <ComboBoxItem Content="1" />
+                        <ComboBoxItem Content="2" />
+                        <ComboBoxItem Content="4" />
+                        <ComboBoxItem Content="8" />
+                    </ComboBox>
+                </StackPanel>
+                <CheckBox Name="ShowStaticToggle" Content="Show Static" IsChecked="True" Foreground="White" />
+                <CheckBox Name="ShowMovingToggle" Content="Show Moving" IsChecked="True" Foreground="White" />
+                <Button Name="DrawButton" Content="Draw" />
+                <Button Name="CircleCenterButton" Content="Circle Center" />
+                <Button Name="MoveButton" Content="Move" />
+                <Button Name="DeleteButton" Content="Delete" />
+                <Button Content="Instance" />
+                <Button Content="Copy 20" />
+                <Button Content="Copy 21" />
+                <Button Content="Copy 22" />
+                <Button Content="Copy 23" />
+                <Button Name="StopButton" Content="Stop" />
+                <Button Content="Text" />
+                <Button Content="Number" />
+                <Button Content="Hold" />
+                <Button Content="Garbage" />
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>
